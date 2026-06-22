@@ -1,9 +1,9 @@
 const cacheName = "MAD-Sandwich Please-1.0";
 const contentToCache = [
-    "Build/WebGL.loader.js",
-    "Build/WebGL.framework.js.br",
-    "Build/WebGL.data.br",
-    "Build/WebGL.wasm.br",
+    "Build/docs.loader.js",
+    "Build/docs.framework.js",
+    "Build/docs.data",
+    "Build/docs.wasm",
     "TemplateData/style.css",
     "TemplateData/logo_mad.png",
     "TemplateData/BG.png",
